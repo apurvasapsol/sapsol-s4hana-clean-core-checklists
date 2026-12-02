@@ -9,12 +9,16 @@ Practical governance checklists for North American enterprise SAP teams adopting
 1. [90-Day S/4HANA Prepare-Phase Readiness Checklist](./checklists/s4hana-prepare-phase-checklist.md)
 2. [SAP PI/PO to Integration Suite 2027 Migration Checklist](./checklists/pipo-2027-migration-checklist.md)
 3. [Zero Trust Behavioral Defense Checklist for SAP S/4HANA](./checklists/zero-trust-s4hana-checklist.md)
+4. [SAP BTP Side-by-Side Extension Checklist](./checklists/sap-btp-modernization-checklist.md)
+5. [SAP Joule & Enterprise AI Governance Checklist](./checklists/sap-joule-agents-governance-checklist.md)
+6. [SAP & Databricks Governed AI Readiness Checklist](./checklists/sap-databricks-ai-readiness-checklist.md)
 
 ## Full Whitepapers & Guides
 
 - **17-Page Whitepaper:** [Context-Driven SAP Architecture for S/4HANA](https://sapsol.com/whitepapers/context-driven-sap-architecture-s4hana-whitepaper/?utm_source=github&utm_medium=distribution&utm_campaign=SAPSOL-2026-W49)
 - **22-Page Playbook:** [Zero Trust in the Autonomous Enterprise](https://sapsol.com/whitepapers/sap-zero-trust-s4hana-whitepaper/?utm_source=github&utm_medium=distribution&utm_campaign=SAPSOL-2026-W49)
 - **22-Page Playbook:** [The 2027 SAP PI/PO Migration Playbook](https://sapsol.com/whitepapers/sap-pi-po-migration-playbook-2027/?utm_source=github&utm_medium=distribution&utm_campaign=SAPSOL-2026-W49)
+- **Clean Core Whitepaper:** [SAP Clean Core Readiness Assessment](https://sapsol.com/whitepapers/sap-clean-core-readiness-whitepaper/?utm_source=github&utm_medium=distribution&utm_campaign=SAPSOL-2026-W49)
 - **Readiness Blog:** [SAP Cloud ALM Migration Assistants & Signavio Discovery](https://sapsol.com/sap-cloud-alm-migration-assistants-s4hana-readiness/?utm_source=github&utm_medium=distribution&utm_campaign=SAPSOL-2026-W49)
 
 ## Contact
