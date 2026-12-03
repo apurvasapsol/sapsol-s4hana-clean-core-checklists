@@ -6,6 +6,6 @@ Companion checklist for **TraceSecure™** (A Product of SAPSOL Technologies LLC
 
 ## Checklist
 - [ ] Apply kernel and Web Dispatcher updates for ICM2SHELL (Notes 3778530 / 3778556).
-- [ ] Apply PROXYGATE Note 3798345 and verify SAP Gateway  /  ACLs.
+- [ ] Apply PROXYGATE Note 3798345 and verify SAP Gateway `secinfo` / `reginfo` ACLs.
 - [ ] Apply SAML2 Service Provider Note 3849308 and monitor privileged/off-hours sessions.
-- [ ] Enable real-time behavioral telemetry on , , , and external RFC calls.
+- [ ] Enable real-time behavioral telemetry on `XK02`, `LFBK`, `F110`, and external RFC calls.
