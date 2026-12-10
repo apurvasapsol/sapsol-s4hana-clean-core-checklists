@@ -26,3 +26,7 @@ Practical governance checklists for North American enterprise SAP teams adopting
 - Website: https://sapsol.com/contact-us/
 - Email: info@sapsol.com
 - Advisory Line: +1 343 800 0733
+
+### MLC College SAP Training & Career Checklists
+- [09_SAP_Systems_Implementation_Module_Mastery_Checklist.md](./09_SAP_Systems_Implementation_Module_Mastery_Checklist.md) — Companion to [MLC College SAP Systems Implementation Blog](https://www.mlc-college.com/blogs/sap-courses-career-readiness-fi-co-mm-sd) & [Whitepaper](https://www.mlc-college.com/whitepapers/sap-systems-implementation-module-mastery-guide)
+- [10_SAP_FICO_Career_Readiness_Checklist.md](./10_SAP_FICO_Career_Readiness_Checklist.md) — Companion to [SAP FICO Training in Mississauga Blog](https://www.mlc-college.com/blogs/sap-fico-training-mississauga) & [Whitepaper](https://www.mlc-college.com/whitepapers/sap-fico-training-mississauga)
